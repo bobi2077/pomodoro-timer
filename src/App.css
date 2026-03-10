@@ -1,0 +1,101 @@
+.app {
+  text-align: center;
+  color: white;
+  min-width: 340px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.mode-tabs {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.mode-tab {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.mode-tab:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.mode-tab.active {
+  background: rgba(255, 255, 255, 0.3);
+  font-weight: 700;
+}
+
+.timer-display {
+  font-size: 7rem;
+  font-weight: 700;
+  margin: 1rem 0 2rem;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-main {
+  padding: 1rem 3.5rem;
+  font-size: 1.4rem;
+  background: white;
+  color: #333;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+}
+
+.btn-main:active {
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+  transform: translateY(2px);
+}
+
+.btn-reset {
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.sessions {
+  margin-top: 2.5rem;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.sessions span {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
